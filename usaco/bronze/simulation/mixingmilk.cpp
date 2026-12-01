@@ -7,7 +7,8 @@ int main(){
    long long temp = 0LL;
    for(int i = 0; i < 3; i++){
       long long c = 0 , m = 0;
-      cin >> c >> m;
+      cin >> c;
+      cin >> m;
       container.push_back(c);
       milk.push_back(m);
    } 

@@ -34,3 +34,4 @@ void solve(int length , string values)
    swaps += (uncrossed1 + uncrossed2) / 2;
    cout << swaps << endl;
 }
+

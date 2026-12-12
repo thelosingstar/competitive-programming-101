@@ -1,7 +1,7 @@
 # cp-solutions
 Start : 10th November 2026
 
-Starting Competitive Programming at 9th Grade.
+Competitive programming solutions in C++ (Codeforces & USACO) • Started Nov 2026
 
 Goals : Reach Gold/Platinum in USACO | Reach Master in Codeforces (2100+ elo).
 

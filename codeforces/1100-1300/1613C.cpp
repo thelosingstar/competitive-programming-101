@@ -47,3 +47,4 @@ void solve(){
     }
     cout << duration << endl;
 }
+

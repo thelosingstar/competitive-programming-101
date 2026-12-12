@@ -1,4 +1,4 @@
-# competitive-programming-101
+# cp-solutions
 Start : 10th November 2026
 
 Starting Competitive Programming at 9th Grade.

@@ -33,3 +33,4 @@ void solve(){
     }
     cout << answer << endl;
 }
+
